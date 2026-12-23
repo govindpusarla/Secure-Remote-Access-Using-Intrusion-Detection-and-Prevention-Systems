@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment and local databases
+.env
+*.db
+*.sqlite3
+backend/securenet.db
+backend/instance/
+backend/backups/
+instance/
+
+# Runtime / logs
+*.log
+backend/ids/logs/
+backend/ids/eve.json
+.suricata_parser_state.json
+
+# Frontend
+frontend/node_modules/
+# frontend/dist/ is intentionally kept: Flask serves the prebuilt SPA from it.
